@@ -10,4 +10,4 @@ The pages should match up exactly, but the line endings sometimes vary a little 
 
 I also can't guarantee that the text is all correct as I haven't proofread every word of it, but the bits I have read have been correct.
 
-It also won't load perfectly in actual WordPerfect 7.0D — the software I created can handle images in non-PIX format, which WP7 can't.
+It also won't load perfectly in actual WordStar 7.0D — the software I created can handle images in non-PIX format, which WP7 can't.
